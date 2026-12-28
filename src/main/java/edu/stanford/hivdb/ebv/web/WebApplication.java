@@ -33,6 +33,7 @@ public class WebApplication extends Application {
 	public WebApplication() {
 		singletons.add(new GraphQLService());
 		classes.add(CorsFilter.class);
+		classes.add(UncaughtExceptionMapper.class);
 	}
 
 	@Override
