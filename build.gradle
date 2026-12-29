@@ -58,5 +58,5 @@ subprojects {
 }
 
 test {
-    useJUnitPlatform()
+    useJUnit()
 }
