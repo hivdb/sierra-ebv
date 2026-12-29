@@ -22,7 +22,7 @@ dev: build
 
 release:
 	@docker login
-	@docker-buildx build --platform ${PLATFORMS} \
+	@docker buildx build --platform ${PLATFORMS} \
 		-t ${DOCKERREPO}:${VERSION} \
 		-t ${DOCKERREPO}:latest \
 		--push .
