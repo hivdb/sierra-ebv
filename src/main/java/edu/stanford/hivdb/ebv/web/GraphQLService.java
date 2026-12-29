@@ -38,19 +38,13 @@ import edu.stanford.hivdb.utilities.Json;
 import graphql.ExecutionInput;
 import graphql.ExecutionResult;
 import graphql.GraphQL;
-import graphql.schema.GraphQLSchema;
 
 @Path("/graphql")
 @Produces(MediaType.APPLICATION_JSON)
 @Consumes(MediaType.APPLICATION_JSON)
 public class GraphQLService {
 
-	private final static GraphQLSchema schema = SierraSchema.makeSchema(SEV.getInstance());
-	private final GraphQL graphql;
-
-	public GraphQLService() {
-		graphql = GraphQL.newGraphQL(schema).build();
-	}
+	private final static GraphQL graphql = SierraSchema.makeGraphQL(SEV.getInstance());
 
 	private static class GraphQLRequest {
 		public String query;
