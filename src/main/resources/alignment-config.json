@@ -20,7 +20,7 @@
       "fragmentName": "SEVNP",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVNP",
-      "refRanges": [[458, 2674]],
+      "refRanges": [[458, 2671]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -28,7 +28,7 @@
       "fragmentName": "SEVVP35",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVVP35",
-      "refRanges": [[3138, 4127]],
+      "refRanges": [[3138, 4124]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -36,7 +36,7 @@
       "fragmentName": "SEVVP40",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVVP40",
-      "refRanges": [[4454, 5434]],
+      "refRanges": [[4454, 5431]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -44,7 +44,7 @@
       "fragmentName": "SEVGP",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVGP",
-      "refRanges": [[5998, 6882], [6882, 8027]],
+      "refRanges": [[5998, 6882], [6882, 8024]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -52,7 +52,7 @@
       "fragmentName": "SEVsGP",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVsGP",
-      "refRanges": [[5998, 7116]],
+      "refRanges": [[5998, 7113]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -60,7 +60,7 @@
       "fragmentName": "SEVssGP",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVssGP",
-      "refRanges": [[5998, 6881], [6883, 6955]],
+      "refRanges": [[5998, 6881], [6883, 6952]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -68,7 +68,7 @@
       "fragmentName": "SEVVP30",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVVP30",
-      "refRanges": [[8441, 9307]],
+      "refRanges": [[8441, 9304]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -76,7 +76,7 @@
       "fragmentName": "SEVVP24",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVVP24",
-      "refRanges": [[10299, 11054]],
+      "refRanges": [[10299, 11051]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     },
@@ -84,7 +84,7 @@
       "fragmentName": "SEVL",
       "fromFragment": "Gulu::NC_006432.1",
       "geneName": "SEVL",
-      "refRanges": [[11535, 18167]],
+      "refRanges": [[11535, 18164]],
       "minMatchPcnt": 60,
       "minNumOfAA": 50
     }
