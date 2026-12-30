@@ -14,7 +14,7 @@
         "codon-alignment", "10299", "11054",
         "codon-alignment", "11535", "18167"
       ],
-      "minimap2Opts": "-w 5 --score-N 0 --secondary no"
+      "minimap2Opts": "-w 5 --score-N 0 --secondary no --no-long-join"
     },
     {
       "fragmentName": "SEVNP",

@@ -2,6 +2,8 @@ package edu.stanford.hivdb.ebv;
 
 import static org.junit.Assert.*;
 
+import java.io.IOException;
+import java.io.InputStream;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
@@ -13,6 +15,7 @@ import edu.stanford.hivdb.sequences.AlignedGeneSeq;
 import edu.stanford.hivdb.sequences.AlignedSequence;
 import edu.stanford.hivdb.sequences.Aligner;
 import edu.stanford.hivdb.sequences.Sequence;
+import edu.stanford.hivdb.utilities.FastaUtils;
 import edu.stanford.hivdb.viruses.Gene;
 
 public class SEVTest {
@@ -67,5 +70,28 @@ public class SEVTest {
 				);
 			}
 		}
+	}
+
+	/**
+	 * Genes on both sides of a long gap must be kept. Without --no-long-join,
+	 * minimap2 2.19 and later lose NP and the first half of this part of L.
+	 */
+	@Test
+	public void testLongGap() throws IOException {
+		List<Sequence> parts;
+		try (InputStream stream = SEVTest.class.getResourceAsStream("/sequences/MW797176-NP-L.fasta")) {
+			parts = FastaUtils.readStream(stream);
+		}
+		AlignedSequence<SEV> aligned = Aligner.getInstance(sev).align(new Sequence(
+			"MW797176.1 NP + gap + L",
+			parts.get(0).getSequence() + "N".repeat(8891) + parts.get(1).getSequence()
+		));
+		assertTrue(aligned.getDiscardedGenes().isEmpty());
+		AlignedGeneSeq<SEV> geneNP = aligned.getAlignedGeneSequence("NP");
+		assertEquals(92, geneNP.getFirstAA());
+		assertEquals(436, geneNP.getLastAA());
+		AlignedGeneSeq<SEV> geneL = aligned.getAlignedGeneSequence("L");
+		assertEquals(1, geneL.getFirstAA());
+		assertEquals(898, geneL.getLastAA());
 	}
 }
