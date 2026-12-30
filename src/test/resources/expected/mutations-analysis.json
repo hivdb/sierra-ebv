@@ -1,0 +1,134 @@
+{
+  "data": {
+    "mutationsAnalysis": {
+      "name": null,
+      "validationResults": [],
+      "allGeneMutations": [
+        {
+          "gene": {
+            "name": "VP35"
+          },
+          "mutations": [
+            {
+              "gene": {
+                "name": "VP35"
+              },
+              "reference": "K",
+              "consensus": "K",
+              "position": 50,
+              "displayAAs": "R",
+              "AAs": "R",
+              "unusualAAs": "[R]",
+              "displayAAChars": [
+                "R"
+              ],
+              "AAChars": [
+                "R"
+              ],
+              "triplet": "",
+              "insertedNAs": "",
+              "isInsertion": false,
+              "isDeletion": false,
+              "isIndel": false,
+              "isAmbiguous": false,
+              "isApobecMutation": false,
+              "isApobecDRM": false,
+              "isUnsequenced": false,
+              "isDRM": false,
+              "DRMDrugClass": null,
+              "hasStop": false,
+              "isUnusual": true,
+              "isSDRM": false,
+              "SDRMDrugClass": null,
+              "TSMDrugClass": null,
+              "types": [
+                "Other"
+              ],
+              "primaryType": "Other",
+              "comments": [],
+              "text": "K50R",
+              "shortText": "K50R",
+              "totalReads": null,
+              "allAAReads": null
+            }
+          ]
+        },
+        {
+          "gene": {
+            "name": "VP40"
+          },
+          "mutations": [
+            {
+              "gene": {
+                "name": "VP40"
+              },
+              "reference": "S",
+              "consensus": "S",
+              "position": 50,
+              "displayAAs": "K",
+              "AAs": "K",
+              "unusualAAs": "[K]",
+              "displayAAChars": [
+                "K"
+              ],
+              "AAChars": [
+                "K"
+              ],
+              "triplet": "",
+              "insertedNAs": "",
+              "isInsertion": false,
+              "isDeletion": false,
+              "isIndel": false,
+              "isAmbiguous": false,
+              "isApobecMutation": false,
+              "isApobecDRM": false,
+              "isUnsequenced": false,
+              "isDRM": false,
+              "DRMDrugClass": null,
+              "hasStop": false,
+              "isUnusual": true,
+              "isSDRM": false,
+              "SDRMDrugClass": null,
+              "TSMDrugClass": null,
+              "types": [
+                "Other"
+              ],
+              "primaryType": "Other",
+              "comments": [],
+              "text": "S50K",
+              "shortText": "S50K",
+              "totalReads": null,
+              "allAAReads": null
+            }
+          ]
+        }
+      ],
+      "mutationPrevalences": [
+        {
+          "boundMutation": {
+            "text": "K50R"
+          },
+          "matched": [
+            {
+              "AA": "R",
+              "subtypes": []
+            }
+          ],
+          "others": []
+        },
+        {
+          "boundMutation": {
+            "text": "S50K"
+          },
+          "matched": [
+            {
+              "AA": "K",
+              "subtypes": []
+            }
+          ],
+          "others": []
+        }
+      ]
+    }
+  }
+}
