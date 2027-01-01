@@ -25,6 +25,7 @@ import jakarta.ws.rs.ApplicationPath;
 import jakarta.ws.rs.core.Application;
 
 import edu.stanford.hivdb.graphql.UncaughtExceptionMapper;
+import edu.stanford.hivdb.ebv.SEV;
 
 @ApplicationPath("/")
 public class WebApplication extends Application {
@@ -33,6 +34,8 @@ public class WebApplication extends Application {
 	private Set<Class<?>> classes = new HashSet<>();
 	
 	public WebApplication() {
+		// Load the data at the start, so that the first requests don't wait for it
+		SEV.getInstance().preload();
 		singletons.add(new GraphQLService());
 		classes.add(CorsFilter.class);
 		classes.add(UncaughtExceptionMapper.class);

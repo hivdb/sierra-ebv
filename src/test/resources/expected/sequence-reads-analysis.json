@@ -1,8 +1,4 @@
 {
-  "errors": [
-    "Exception while fetching data (/sequenceReadsAnalysis[0]/allGeneSequenceReads[0]/histogram/usualSitesBy) : Cannot invoke \"String.length()\" because \"s\" is null",
-    "Exception while fetching data (/sequenceReadsAnalysis[0]/allGeneSequenceReads[1]/histogram/usualSitesBy) : Cannot invoke \"String.length()\" because \"s\" is null"
-  ],
   "data": {
     "sequenceReadsAnalysis": [
       {
@@ -11,8 +7,6 @@
           "name": "SEV",
           "display": "Sudan-EBV"
         },
-        "cutoffSuggestionLooserLimit": null,
-        "cutoffSuggestionStricterLimit": null,
         "validationResults": [
           {
             "level": "WARNING",
@@ -2160,7 +2154,48 @@
                   "count": 0
                 }
               ],
-              "usualSitesBy": null,
+              "usualSitesBy": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.2,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.2,
+                  "percentStop": 0.5,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.5,
+                  "percentStop": 1.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 2.0,
+                  "percentStop": 5.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.0,
+                  "percentStop": 0.2,
+                  "count": 0
+                }
+              ],
               "drmSites": [
                 {
                   "percentStart": 0.1,
@@ -2647,7 +2682,48 @@
                   "count": 0
                 }
               ],
-              "usualSitesBy": null,
+              "usualSitesBy": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.2,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.2,
+                  "percentStop": 0.5,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.5,
+                  "percentStop": 1.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 2.0,
+                  "percentStop": 5.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.0,
+                  "percentStop": 0.2,
+                  "count": 0
+                }
+              ],
               "drmSites": [
                 {
                   "percentStart": 0.1,
